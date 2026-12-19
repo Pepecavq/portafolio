@@ -255,3 +255,51 @@ ul { margin: 0; padding: 0; list-style: none; }
   .h3 { font-size: 22px; }
   .lead { font-size: 17px; }
 }
+
+/* ============================================================
+   Números
+   ============================================================ */
+.stats {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap);
+  padding: 56px var(--pad-x); background: var(--white); border-bottom: var(--line);
+}
+.stat { display: flex; flex-direction: column; gap: 12px; padding: 16px 20px; }
+.stat-n { font-family: var(--f-mono); font-weight: 600; font-size: 64px; line-height: 1.06; }
+
+/* ============================================================
+   01 Sobre mí
+   ============================================================ */
+.about { display: flex; align-items: center; gap: 64px; }
+.about-text { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.about-photo { width: 400px; flex: none; margin: 0; }
+.about-photo img { width: 100%; height: 480px; object-fit: cover; border-bottom: var(--line); }
+.about-photo figcaption { padding: 12px 16px; }
+
+/* ============================================================
+   02 Liderazgo
+   ============================================================ */
+.sec-head { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin-bottom: 40px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); margin-top: var(--gap); }
+.photo-card { display: flex; flex-direction: column; }
+.photo-card > img, .photo-card picture img { width: 100%; height: 320px; object-fit: cover; border-bottom: var(--line); }
+.card-body { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 24px; }
+.card--yellow { background: var(--yellow); }
+
+@media (max-width: 960px) {
+  .stats { padding: 40px var(--pad-x); }
+  .stat-n { font-size: 52px; }
+  .about { flex-direction: column; align-items: stretch; gap: 32px; }
+  .about-photo { width: 100%; max-width: 520px; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .grid-3 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .stats { grid-template-columns: 1fr; gap: 16px; }
+  .stat-n { font-size: 48px; }
+  .about-photo img { height: 420px; }
+  .grid-3, .grid-2 { grid-template-columns: 1fr; gap: 16px; }
+  .grid-2 { margin-top: 16px; }
+  .photo-card > img, .photo-card picture img { height: 260px; }
+  .card-body { padding: 20px; }
+}

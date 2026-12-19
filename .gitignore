@@ -19,3 +19,6 @@ node_modules/
 
 # Originales sin optimizar
 _originals/
+
+# Configuración local de Claude Code
+.claude/
