@@ -35,7 +35,7 @@
 
 <!-- ============ Portada ============ -->
 <header class="hero on-dark" id="top">
-  <div class="hero-main">
+  <div class="hero-bar">
     <nav class="nav" aria-label="Principal" data-en-aria="Main">
       <a class="brand" href="#top">JECQ.</a>
       <ul class="nav-links" id="menu">
@@ -43,17 +43,23 @@
         <li><a href="#liderazgo" data-en="Leadership">Liderazgo</a></li>
         <li><a href="#robotica" data-en="Robotics">Robótica</a></li>
         <li><a href="#proyectos" data-en="Projects">Proyectos</a></li>
+        <li><a href="#habilidades" data-en="Skills">Habilidades</a></li>
+        <li><a href="#personal" data-en="Personal">Personal</a></li>
+        <li><a href="#frases" data-en="Words">Frases</a></li>
         <li><a href="#contacto" data-en="Contact">Contacto</a></li>
       </ul>
       <div class="lang" role="group" aria-label="Idioma" data-en-aria="Language">
         <button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button>
         <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
       </div>
+      <a class="nav-cv" href="assets/cv-2026-es.pdf" data-cv target="_blank" rel="noopener">CV ↗</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
         <span class="bars" aria-hidden="true"><span></span></span>
         <span data-en="Menu">Menú</span>
       </button>
     </nav>
+  </div>
+  <div class="hero-main">
 
     <div class="hero-copy">
       <span class="tag intro" style="--i:0" data-en="JECQ-00 · Portfolio 2026">JECQ-00 · Portafolio 2026</span>
@@ -132,7 +138,7 @@
       <span class="label" data-en="02 · Leadership &amp; Growth">02 · Liderazgo y crecimiento</span>
       <h2 class="h2 measure" id="t-liderazgo" data-en="Initiative, teamwork, and the ability to lead when it counts.">Iniciativa, trabajo en equipo y la capacidad de liderar cuando importa.</h2>
     </div>
-    <div class="grid-3">
+    <div class="grid-4">
       <article class="card photo-card reveal">
         <picture>
           <source type="image/webp" srcset="assets/img/unidos-mentoring-640.webp 640w, assets/img/unidos-mentoring-1200.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw">
@@ -166,15 +172,26 @@
           <p class="lead" data-en="Logistics, safety and activities for the youngest kids. This is where I learned to solve things fast and keep the team's energy up when the day gets long.">Logística, seguridad y actividades para los más pequeños. Aquí aprendí a resolver rápido y a mantener la energía del equipo cuando el día se hace largo.</p>
         </div>
       </article>
+      <article class="card photo-card reveal">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-accompany-640.webp 640w, assets/img/unidos-accompany-1200.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1180px) 50vw, 25vw">
+          <img src="assets/img/unidos-accompany-640.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Pepe acompañando a un joven en Verano Unidos" data-en-alt="Pepe accompanying a young person at Verano Unidos">
+        </picture>
+        <div class="card-body">
+          <span class="label" data-en="JECQ-L4 · Volunteering · Unidos 2025">JECQ-L4 · Voluntariado · Unidos 2025</span>
+          <h3 class="h3" data-en="Showing up for others">Estar para los demás</h3>
+          <p class="lead" data-en="I thought I was helping people, but they helped me more. They lit up my day and helped me understand that even when things are bad, you can still do things right.">Pensé que estaba ayudando, pero ellos me ayudaron más. Alegraron mi día y me hicieron entender que aun cuando las cosas están mal, puedes hacer las cosas bien.</p>
+        </div>
+      </article>
     </div>
     <div class="grid-2">
       <article class="card card--yellow card-body reveal">
-        <span class="label">JECQ-L4 · SeLíder</span>
+        <span class="label">JECQ-L5 · SeLíder</span>
         <h3 class="h3" data-en="Leadership seminar">Seminario de liderazgo</h3>
         <p class="lead" data-en="I attended a seminar that changed my life. Before, I was a leader but without direction — they helped me build a path to sharpen my skills.">Asistí a un seminario que cambió mi vida. Antes era líder pero sin dirección; me ayudaron a construir un camino para afinar mis habilidades.</p>
       </article>
       <article class="card card--yellow card-body reveal">
-        <span class="label" data-en="JECQ-L5 · Team &amp; Projects">JECQ-L5 · Equipo y proyectos</span>
+        <span class="label" data-en="JECQ-L6 · Team &amp; Projects">JECQ-L6 · Equipo y proyectos</span>
         <h3 class="h3" data-en="Leadership roles">Roles de liderazgo</h3>
         <p class="lead" data-en="I think a leader isn't necessarily a captain, but someone who pushes everyone to be better. That's why I always try to set the right example for my team, to make us all better.">Creo que un líder no es necesariamente un capitán, sino alguien que empuja a todos a ser mejores. Por eso siempre trato de dar el ejemplo correcto para mi equipo, para que todos mejoremos.</p>
       </article>
@@ -233,13 +250,28 @@
   </div>
 </section>
 
+<!-- ============ Cada vez. Cada partido. ============ -->
+<section class="statement on-dark reveal-scope" aria-labelledby="t-statement">
+  <figure class="statement-bg" aria-hidden="true">
+    <picture>
+      <source type="image/webp" srcset="assets/img/frc-match-1200.webp 1200w, assets/img/frc-match-1600.webp 1600w" sizes="100vw">
+      <img class="no-zoom" src="assets/img/frc-match-1600.jpg" width="1600" height="1066" loading="lazy" decoding="async" alt="">
+    </picture>
+  </figure>
+  <div class="wrap">
+    <span class="tag reveal">NUTS &amp; VOLTS · 7725</span>
+    <h2 class="statement-title reveal" id="t-statement"><span data-en="Every time.">Cada vez.</span><span data-en="Every match.">Cada partido.</span></h2>
+    <p class="reveal" data-en="When I go into a match everything else disappears — and I remember all the work it took, and the nights I put in for it. When I enter, I always give everything.">Cuando entro a un partido, todo lo demás desaparece, y recuerdo todo el trabajo que costó y las noches que le metí. Cuando entro, siempre lo doy todo.</p>
+  </div>
+</section>
+
 <!-- ============ 03 Robótica ============ -->
 <section class="section bg-blue on-blue" id="robotica" aria-labelledby="t-robotica">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="label" data-en="03 · Robotics &amp; Competition">03 · Robótica y competencia</span>
       <h2 class="h2 measure" id="t-robotica" data-en="Where I build, fail, adjust, and compete again.">Donde construyo, fallo, ajusto y vuelvo a competir.</h2>
-      <p class="lead measure" data-en="In the FIRST Robotics Competition I hold two leadership positions on my team: human player in my freshman year, and Strategy Driver in my sophomore year — earned through effort, leadership, and composure in tense situations.">En la FIRST Robotics Competition tengo dos posiciones de liderazgo en mi equipo: jugador humano en primer año y piloto de estrategia en segundo, ganadas por mi esfuerzo, liderazgo y temple en situaciones de presión.</p>
+      <p class="lead measure" data-en="Years of experience in competition robotics — from middle-school builds to the FRC field.">Años de experiencia en robótica de competencia, desde los armados de secundaria hasta la cancha de FRC.</p>
     </div>
     <div class="robo">
       <article class="card robo-main reveal">
@@ -262,7 +294,7 @@
           <div class="card-body">
             <span class="label">JECQ-R2 · Nuts &amp; Volts 7725 · FRC</span>
             <h3 class="h3" data-en="Strategy Driver &amp; Human Player">Piloto de estrategia y jugador humano</h3>
-            <p class="lead" data-en="When I go into a match everything else disappears — and I remember all the work it took, and the nights I put in for it. When I enter, I always give everything.">Cuando entro a un partido, todo lo demás desaparece, y recuerdo todo el trabajo que costó y las noches que le metí. Cuando entro, siempre lo doy todo.</p>
+            <p class="lead" data-en="In the FIRST Robotics Competition I hold two leadership positions on my team: human player in my freshman year, and Strategy Driver in my sophomore year — earned through effort, leadership, and composure in tense situations.">En la FIRST Robotics Competition tengo dos posiciones de liderazgo en mi equipo: jugador humano en primer año y piloto de estrategia en segundo, ganadas por mi esfuerzo, liderazgo y temple en situaciones de presión.</p>
           </div>
         </article>
         <article class="card card--yellow h-card reveal">
@@ -503,7 +535,7 @@
   <span class="footer-mark" aria-hidden="true">JECQ.</span>
   <div class="footer-row label">
     <span>José Emanuel Cavazos Quintanilla · © 2026</span>
-    <span><a href="https://instagram.com/pepe.cavq" target="_blank" rel="noopener">@pepe.cavq</a> · <a href="https://github.com/pepecavq" target="_blank" rel="noopener">pepecavq</a></span>
+    <span class="footer-links"><a href="https://www.linkedin.com/in/jose-emanuel-cavazos-quintanilla-220a7b357/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://instagram.com/pepe.cavq" target="_blank" rel="noopener">@pepe.cavq</a> · <a href="https://github.com/pepecavq" target="_blank" rel="noopener">pepecavq</a> · <a href="https://wa.me/528110229411" target="_blank" rel="noopener">WhatsApp</a></span>
   </div>
 </footer>
 

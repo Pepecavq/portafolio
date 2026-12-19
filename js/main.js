@@ -139,7 +139,7 @@
   onScroll();
 
   /* ---------- Sección activa en el menú ---------- */
-  var sectionIds = ['sobre-mi', 'liderazgo', 'robotica', 'proyectos', 'contacto'];
+  var sectionIds = ['sobre-mi', 'liderazgo', 'robotica', 'proyectos', 'habilidades', 'personal', 'frases', 'contacto'];
   var sections = sectionIds.map(function (id) { return document.getElementById(id); }).filter(Boolean);
   function markActive(id) {
     $$('.nav-links a').forEach(function (a) {
@@ -177,6 +177,14 @@
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.remove('reveal'); });
+  }
+
+  /* ---------- Bloque «Cada vez. Cada partido.»: la foto se acerca al aparecer ---------- */
+  if ('IntersectionObserver' in window) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); so.unobserve(en.target); } });
+    }, { threshold: 0.2 });
+    $$('.statement').forEach(function (el) { so.observe(el); });
   }
 
   /* ---------- Contadores ---------- */
