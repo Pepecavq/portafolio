@@ -410,3 +410,41 @@ ul { margin: 0; padding: 0; list-style: none; }
   .quotes { grid-template-columns: 1fr; gap: 28px; }
   .quote blockquote { font-size: 20px; }
 }
+
+/* ============================================================
+   08 Contacto
+   ============================================================ */
+.contact { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.contact .h2 { font-size: 64px; line-height: 1; }
+.mail {
+  display: inline-flex; align-items: center; gap: 12px; max-width: 100%;
+  padding: 16px 24px; border: var(--line); background: var(--yellow);
+  font-family: var(--f-display); font-weight: 700; font-size: 40px; line-height: 1.1;
+  text-decoration: none; color: var(--ink); overflow-wrap: anywhere;
+  transition: background-color .15s ease, color .15s ease;
+}
+.mail::before { content: ""; width: 14px; height: 14px; flex: none; border: 2px solid currentColor; border-radius: 50%; }
+.mail:hover { background: var(--ink); color: var(--yellow); }
+
+/* ============================================================
+   Pie
+   ============================================================ */
+.footer { background: var(--ink); color: var(--white); padding: 48px var(--pad-x) 24px; }
+.footer-mark {
+  display: block; font-family: var(--f-display); font-weight: 700; color: var(--yellow);
+  font-size: clamp(88px, 15.3vw, 220px); line-height: .9; letter-spacing: -0.04em;
+}
+.footer-row { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; margin-top: 16px; }
+.footer-row a { text-decoration: none; }
+.footer-row a:hover { color: var(--yellow); }
+
+@media (max-width: 960px) {
+  .contact .h2 { font-size: 48px; }
+  .mail { font-size: 30px; }
+}
+@media (max-width: 640px) {
+  .contact .h2 { font-size: 40px; line-height: 1.1; }
+  .mail { font-size: 20px; padding: 14px 16px; }
+  .contact .btn-row .btn { flex: 1 1 140px; justify-content: center; }
+  .footer-row { flex-direction: column; }
+}
