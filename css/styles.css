@@ -375,3 +375,38 @@ ul { margin: 0; padding: 0; list-style: none; }
   .skill-cat { width: 100%; }
   .skill-name { font-size: 20px; }
 }
+
+/* ============================================================
+   06 Algo personal
+   ============================================================ */
+.personal { display: flex; align-items: center; gap: 48px; }
+.personal-photos { display: flex; gap: var(--gap); flex: none; }
+.personal-photos img { width: 300px; height: 420px; object-fit: cover; border: var(--line); }
+.personal-text { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.personal-text .h2 { font-size: 48px; }
+
+/* ============================================================
+   07 Frases
+   ============================================================ */
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px var(--gap); margin: 0; }
+.quote { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 2px solid var(--yellow); margin: 0; }
+.quote blockquote { margin: 0; font-family: var(--f-display); font-weight: 500; font-size: 22px; line-height: 1.36; color: var(--white); }
+.quote figcaption { color: var(--grey); }
+.bg-ink .sec-label { color: var(--yellow); display: block; margin-bottom: 40px; }
+
+@media (max-width: 1180px) {
+  .personal-photos img { width: 240px; height: 340px; }
+}
+@media (max-width: 960px) {
+  .personal { flex-direction: column; align-items: stretch; gap: 32px; }
+  .personal-photos img { width: auto; flex: 1; min-width: 0; height: 360px; }
+  .personal-text .h2 { font-size: 40px; }
+  .quotes { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .personal-photos { gap: 12px; }
+  .personal-photos img { height: 260px; }
+  .personal-text .h2 { font-size: 34px; line-height: 1.12; }
+  .quotes { grid-template-columns: 1fr; gap: 28px; }
+  .quote blockquote { font-size: 20px; }
+}
