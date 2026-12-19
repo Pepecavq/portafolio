@@ -1,0 +1,21 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Secretos y variables
+.env
+.env.*
+*.pem
+*.key
+
+# Netlify / herramientas locales
+.netlify/
+node_modules/
+
+# Originales sin optimizar
+_originals/

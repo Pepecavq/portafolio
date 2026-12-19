@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Emanuel Cavazos Quintanilla — STEM & Leadership</title>
+<meta name="description" content="José Emanuel Cavazos Quintanilla — estudiante de STEM, líder y creador. Robótica de competencia FRC 7725 (Nuts & Volts), voluntariado y proyectos de ingeniería como una prótesis para perros. STEM student, leader and builder.">
+<meta name="keywords" content="José Cavazos, JECQ, STEM, robótica, FRC 7725, Nuts & Volts, CAD, Onshape, liderazgo, portafolio, ingeniería, México">
+<meta name="author" content="José Emanuel Cavazos Quintanilla">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://pepeportafolio.netlify.app/">
+<meta name="theme-color" content="#EDF1F6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1318'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%236F9BD8' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%236F9BD8'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="José Emanuel Cavazos Quintanilla">
+<meta property="og:title" content="José Emanuel Cavazos Quintanilla — STEM & Liderazgo">
+<meta property="og:description" content="Estudiante STEM, líder y creador. Robótica de competencia FRC 7725, voluntariado y proyectos de ingeniería.">
+<meta property="og:url" content="https://pepeportafolio.netlify.app/">
+<meta property="og:image" content="https://pepeportafolio.netlify.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="José Emanuel Cavazos Quintanilla — Portafolio STEM & Liderazgo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="José Emanuel Cavazos Quintanilla — STEM & Liderazgo">
+<meta name="twitter:description" content="Estudiante STEM, líder y creador. Robótica FRC 7725 y proyectos de ingeniería.">
+<meta name="twitter:image" content="https://pepeportafolio.netlify.app/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   CLAY STUDIO — Portfolio of José Emanuel Cavazos Quintanilla
+   Sober/tech clay palette · Apple-style scroll cinematics · ES/EN
+   ============================================================ */
+:root{
+  --bg:#EDF1F6; --bg2:#DFE6EE; --card:#F7F9FC; --card2:#E9EEF4;
+  --ink:#1A1F27; --muted:#5E6875; --faint:#96A0AE;
+  --terra:#4E7BB2; --red:#3C6598; --teal:#6FA0A8; --butter:#B6C1CE; --lav:#98A4C4;
+  --line:rgba(22,30,42,.10);
+  --shadow-dark:rgba(90,105,125,.24); --shadow-light:rgba(255,255,255,.92);
+  --nav-bg:rgba(247,249,252,.75);
+  --scrim:rgba(237,241,246,.72);
+  --grain:.04;
+  --r:22px;
+}
+:root:not([data-theme="light"]){ color-scheme:light; }
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1318; --bg2:#0A0D11; --card:#171C23; --card2:#12161C;
+    --ink:#E9EEF5; --muted:#95A1B2; --faint:#6B7684;
+    --terra:#6F9BD8; --red:#5A83BE; --teal:#7FB0B8; --butter:#AEB8C6; --lav:#A8B2D2;
+    --line:rgba(228,238,250,.10);
+    --shadow-dark:rgba(0,0,0,.5); --shadow-light:rgba(200,220,255,.05);
+    --nav-bg:rgba(23,28,35,.75);
+    --scrim:rgba(11,15,20,.66);
+    --grain:.06;
+  }
+}
+[data-theme="dark"]{
+  --bg:#151412; --bg2:#0F0E0C; --card:#1F1D1A; --card2:#191714;
+  --ink:#EFEDE8; --muted:#A29D94; --faint:#797469;
+  --terra:#D9744B; --red:#CE5B41; --teal:#8FA096; --butter:#D6BC91; --lav:#ADA8C0;
+  --line:rgba(255,250,242,.10);
+  --shadow-dark:rgba(0,0,0,.5); --shadow-light:rgba(255,240,220,.05);
+  --nav-bg:rgba(31,29,26,.75);
+  --grain:.06;
+}
+*{box-sizing:border-box}
+/* Ambient mouse-reactive clay layer — always present, all sections */
+#ambient{position:fixed;inset:0;z-index:0;pointer-events:none;filter:blur(42px);opacity:.85}
+/* Full-page 3D clay parts layer — floats behind content across every section */
+#scene3d{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:1}
+section,footer{position:relative;z-index:1}
+html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Inter',system-ui,sans-serif; font-size:17px; line-height:1.6;
+  overflow-x:hidden; transition:background .6s ease,color .6s ease;
+}
+h1,h2,h3,h4{font-family:'Poppins',sans-serif; font-weight:700; line-height:1.03; letter-spacing:-.022em; margin:0}
+h2{text-wrap:balance}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{position:relative}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px;border-radius:6px}
+
+/* Grain overlay */
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:var(--grain);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode:multiply;
+}
+:root:not([data-theme="light"]) body::after{mix-blend-mode:screen}
+[data-theme="dark"] body::after{mix-blend-mode:screen}
+
+/* Clay helpers — softened for a more sober, tech feel */
+.clay{
+  background:var(--card);border-radius:var(--r);
+  box-shadow:8px 8px 20px var(--shadow-dark), -6px -6px 16px var(--shadow-light);
+  border:1px solid var(--line);
+}
+.pill{border-radius:100px}
+
+/* ---------- Preloader ---------- */
+#pre{position:fixed;inset:0;z-index:10000;background:var(--bg);display:grid;place-items:center;transition:opacity .7s ease,visibility .7s}
+#pre.done{opacity:0;visibility:hidden}
+.pre-blob{width:88px;height:88px;border-radius:46% 54% 55% 45%/54% 46% 54% 46%;
+  background:linear-gradient(145deg,var(--terra),var(--red));
+  box-shadow:8px 8px 20px var(--shadow-dark),-6px -6px 16px var(--shadow-light);
+  animation:morph 3s ease-in-out infinite, spin 6s linear infinite}
+@keyframes morph{0%,100%{border-radius:46% 54% 55% 45%/54% 46% 54% 46%}
+  50%{border-radius:60% 40% 38% 62%/45% 60% 40% 55%}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pre-txt{position:absolute;bottom:12%;left:0;right:0;text-align:center;font-family:'Poppins';font-size:11px;letter-spacing:.35em;color:var(--faint)}
+
+/* ---------- Cursor ---------- */
+.cursor,.cursor-d{position:fixed;top:0;left:0;z-index:9999;pointer-events:none;border-radius:50%;mix-blend-mode:difference}
+.cursor{width:7px;height:7px;background:#fff;transform:translate(-50%,-50%)}
+.cursor-d{width:36px;height:36px;border:1.5px solid #fff;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s}
+.cursor-d.hot{width:60px;height:60px;background:rgba(255,255,255,.12)}
+@media (hover:none){.cursor,.cursor-d{display:none}}
+
+/* Scroll progress */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:9997;background:linear-gradient(90deg,var(--terra),var(--red))}
+
+/* ---------- Nav ---------- */
+nav{position:fixed;top:16px;left:0;right:0;z-index:9000;display:flex;justify-content:center;pointer-events:none}
+.nav-in{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 20px;
+  background:var(--nav-bg);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--line);border-radius:100px;box-shadow:0 8px 26px rgba(60,50,40,.12);max-width:calc(100vw - 28px)}
+.brand{font-family:'Poppins';font-weight:800;letter-spacing:.02em;font-size:18px;margin-right:8px}
+.brand b{color:var(--terra)}
+.nav-links{display:flex;gap:2px;overflow:hidden}
+.nav-links a{font-size:13.5px;font-weight:500;color:var(--muted);padding:8px 12px;border-radius:100px;transition:.2s;white-space:nowrap}
+.nav-links a:hover{color:var(--ink);background:var(--card2)}
+.nav-btns{display:flex;gap:6px;margin-left:6px;align-items:center}
+.iconbtn{height:38px;min-width:38px;padding:0 12px;border:none;cursor:pointer;display:grid;place-items:center;background:var(--card);border-radius:100px;
+  box-shadow:3px 3px 8px var(--shadow-dark),-3px -3px 8px var(--shadow-light);color:var(--ink);font-size:13px;font-family:'Poppins';font-weight:600;transition:transform .2s}
+.iconbtn:active{transform:scale(.92)}
+.cta-cv{font-family:'Poppins';font-weight:600;font-size:13.5px;padding:9px 16px;border-radius:100px;color:#fff;
+  background:linear-gradient(145deg,var(--terra),var(--red));box-shadow:3px 3px 10px var(--shadow-dark)}
+@media(max-width:960px){.nav-links{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;z-index:1;overflow:hidden;padding-top:120px}
+#clay3d{position:absolute;inset:0;z-index:0}
+.hero-glow{position:absolute;z-index:0;filter:blur(80px);border-radius:50%}
+.g1{width:520px;height:520px;background:var(--terra);top:-8%;right:-6%;opacity:.30}
+.g2{width:440px;height:440px;background:var(--lav);bottom:-12%;left:-8%;opacity:.20}
+.g3{width:360px;height:360px;background:var(--teal);top:40%;left:38%;opacity:.14}
+.hero-in{position:relative;z-index:2}
+.hero-in::before{content:"";position:absolute;left:-6%;top:-8%;width:78%;height:128%;z-index:-1;pointer-events:none;
+  background:radial-gradient(58% 62% at 34% 48%, var(--scrim), transparent 74%);filter:blur(6px)}
+@media(max-width:820px){.hero-in::before{width:120%;left:-10%}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Poppins';font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:9px 15px;margin-bottom:22px;background:var(--card2);border:1px solid var(--line);border-radius:100px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 4px rgba(193,97,59,.16)}
+.hero h1{font-size:clamp(44px,8.4vw,112px);font-weight:800;letter-spacing:-.035em}
+.hero h1 .accent{color:var(--terra)}
+.hero-sub{max-width:560px;margin:26px 0 0;font-size:clamp(17px,2.2vw,22px);color:var(--muted);font-weight:500}
+.hero-quote{margin-top:12px;font-family:'Poppins';font-style:italic;color:var(--muted);font-size:15px;max-width:520px}
+.hero-cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Poppins';font-weight:600;font-size:15px;padding:15px 26px;border-radius:100px;cursor:pointer;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{color:#fff;background:linear-gradient(145deg,var(--terra),var(--red));box-shadow:6px 6px 16px var(--shadow-dark),-4px -4px 12px var(--shadow-light)}
+.btn-ghost{color:var(--ink);background:var(--card);box-shadow:6px 6px 16px var(--shadow-dark),-4px -4px 12px var(--shadow-light);border:1px solid var(--line)}
+.scroll-hint{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:2;font-family:'Poppins';font-size:11px;letter-spacing:.3em;color:var(--faint);text-align:center}
+.scroll-hint .bar{width:2px;height:36px;margin:10px auto 0;background:linear-gradient(var(--faint),transparent);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}50.1%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- Section shell ---------- */
+.sec{padding:120px 0}
+.label{display:inline-block;font-family:'Poppins';font-weight:600;font-size:12px;letter-spacing:.18em;color:var(--terra);text-transform:uppercase;margin-bottom:22px;padding:6px 13px;background:var(--card2);border:1px solid var(--line);border-radius:100px}
+.sec h2{font-size:clamp(30px,5vw,54px);max-width:17ch}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:62ch;margin-top:22px}
+.reveal{will-change:transform,opacity}
+
+/* Stat band */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px}
+.stat{padding:26px 22px;text-align:center}
+.stat .n{font-family:'Poppins';font-weight:800;font-size:clamp(32px,4.5vw,48px);color:var(--terra)}
+.stat .t{font-size:13px;color:var(--muted);margin-top:6px;font-weight:500}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.2fr .9fr;gap:56px;align-items:center}
+.about-portrait{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5}
+.about-portrait img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);will-change:transform}
+.about-portrait::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:26px}
+.blob-badge{position:absolute;bottom:-24px;right:-16px;width:112px;height:112px;display:grid;place-items:center;text-align:center;
+  border-radius:46% 54% 55% 45%/54% 46% 54% 46%;background:linear-gradient(145deg,var(--butter),var(--terra));color:#2a1d12;
+  font-family:'Poppins';font-weight:700;font-size:12.5px;box-shadow:6px 6px 16px var(--shadow-dark);animation:spin 24s linear infinite}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:60px}}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:16/11;overflow:hidden;background:var(--card2)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.card:hover .ph img{transform:scale(1.06)}
+.card .bd{padding:24px 24px 28px}
+.tag{font-family:'Poppins';font-weight:600;font-size:11px;letter-spacing:.14em;color:var(--terra);text-transform:uppercase}
+.card h3{font-size:21px;margin:12px 0 10px}
+.card p{font-size:15px;color:var(--muted);margin:0}
+.card.no-img .bd{padding-top:30px}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}}
+
+/* Horizontal gallery strip */
+.strip-head{display:flex;justify-content:space-between;align-items:end;margin-top:70px}
+.strip{display:flex;gap:18px;margin-top:26px;padding:8px 24px 24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(78vw,420px);scroll-snap-align:center;border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.strip figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-family:'Poppins';font-weight:600;font-size:13px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:8px 8px 20px var(--shadow-dark),-6px -6px 16px var(--shadow-light);background:#05070b}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-card{display:flex;flex-direction:column;gap:10px}
+.vlink{font-family:'Poppins';font-weight:600;font-size:13px;color:var(--terra)}
+.vlink:hover{text-decoration:underline}
+@media(max-width:820px){.videos{grid-template-columns:1fr}}
+
+/* Statement interstitial */
+.statement{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;color:#fff}
+.statement .bgimg{position:absolute;inset:0;z-index:0}
+.statement .bgimg img{width:100%;height:120%;object-fit:cover;will-change:transform}
+.statement::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,14,10,.58),rgba(18,14,10,.72))}
+.statement .in{position:relative;z-index:2;padding:0 24px}
+.statement .k{font-family:'Poppins';font-weight:600;letter-spacing:.28em;font-size:13px;opacity:.85}
+.statement h2{color:#fff;font-size:clamp(44px,10vw,116px);margin:18px 0;line-height:.92}
+.statement p{max-width:640px;margin:0 auto;font-size:18px;opacity:.9}
+
+/* Robotics feature */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px}
+.feat .big{grid-column:1/-1;aspect-ratio:21/9;border-radius:24px;overflow:hidden;position:relative}
+.feat .big img{width:100%;height:100%;object-fit:cover}
+.feat-cap{position:absolute;left:30px;bottom:26px;color:#fff;z-index:2}
+.feat .big::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 55%)}
+.feat-cap .tag{color:var(--butter)}
+.feat-cap h3{color:#fff;font-size:clamp(22px,3vw,34px);margin-top:8px;position:relative;z-index:2}
+.subfeat{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.subfeat img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.subfeat:hover img{transform:scale(1.06)}
+.subfeat .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 60%);display:flex;flex-direction:column;justify-content:end;padding:22px;color:#fff}
+.subfeat .ov .tag{color:var(--butter)}
+.subfeat .ov h3{color:#fff;font-size:20px;margin-top:6px}
+.subfeat .ov p{font-size:13.5px;opacity:.85;margin:8px 0 0}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+
+/* Skills */
+.skill-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.skill-col{padding:28px}
+.skill-col .h{font-family:'Poppins';font-weight:600;font-size:12px;letter-spacing:.16em;color:var(--terra);text-transform:uppercase;margin-bottom:18px}
+.skill{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.skill:last-child{border-bottom:none}
+.skill .nm{font-weight:600;font-size:16px}
+.skill .lv{font-family:'Poppins';font-size:10.5px;letter-spacing:.1em;color:var(--muted);padding:5px 11px;border-radius:100px;background:var(--card2);white-space:nowrap}
+.skill .lv.p{color:#fff;background:linear-gradient(145deg,var(--terra),var(--red))}
+@media(max-width:820px){.skill-cols{grid-template-columns:1fr}}
+
+/* Personal */
+.personal{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:22px;align-items:center;margin-top:56px}
+.personal figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:3/4}
+.personal figure img{width:100%;height:100%;object-fit:cover}
+.personal .txt{padding:8px}
+@media(max-width:820px){.personal{grid-template-columns:1fr 1fr}.personal .txt{grid-column:1/-1;order:-1}}
+
+/* Words */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:56px}
+.quote{padding:34px 30px}
+.quote .mark{font-family:'Poppins';font-weight:800;font-size:52px;line-height:.6;color:var(--terra);opacity:.45}
+.quote p{font-size:19px;font-weight:500;margin:6px 0 16px}
+.quote .by{font-family:'Poppins';font-size:12px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+@media(max-width:720px){.quotes{grid-template-columns:1fr}}
+
+/* Contact */
+.contact{padding:130px 0}
+.contact-card{padding:64px 48px;text-align:center;position:relative;overflow:hidden}
+.contact h2{font-size:clamp(38px,6vw,70px)}
+.contact .lead{margin:22px auto 34px}
+.mail{font-family:'Poppins';font-weight:700;font-size:clamp(20px,3.4vw,32px);color:var(--terra);display:inline-block;margin-bottom:34px}
+.socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.soc{padding:13px 22px;font-family:'Poppins';font-weight:600;font-size:14px;border-radius:100px;background:var(--card2);border:1px solid var(--line);transition:transform .2s}
+.soc:hover{transform:translateY(-3px)}
+.cc-blob{position:absolute;border-radius:46% 54% 55% 45%/54% 46% 54% 46%;filter:blur(6px);opacity:.30}
+.ccb1{width:170px;height:170px;background:var(--lav);top:-56px;left:-36px;animation:spin 30s linear infinite}
+.ccb2{width:140px;height:140px;background:var(--teal);bottom:-46px;right:-28px;animation:spin 26s linear infinite reverse}
+
+/* Footer */
+footer{padding:50px 0 60px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;color:var(--muted);font-size:14px}
+.foot a{margin-right:18px}
+.foot a:hover{color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="pre"><div class="pre-blob"></div><div class="pre-txt">SHAPING THE CLAY…</div></div>
+
+<!-- Ambient mouse-reactive clay layer -->
+<canvas id="ambient"></canvas>
+<!-- Full-page 3D clay parts -->
+<canvas id="scene3d"></canvas>
+
+<!-- Cursor -->
+<div class="cursor"></div><div class="cursor-d"></div>
+<div id="prog"></div>
+
+<!-- Nav -->
+<nav><div class="nav-in">
+  <a href="#top" class="brand" data-cursor>JECQ<b>.</b></a>
+  <div class="nav-links">
+    <a href="#about" data-es="Sobre mí">About</a><a href="#leadership" data-es="Liderazgo">Leadership</a><a href="#robotics" data-es="Robótica">Robotics</a>
+    <a href="#projects" data-es="Proyectos">Projects</a><a href="#skills" data-es="Habilidades">Skills</a><a href="#personal" data-es="Personal">Personal</a>
+    <a href="#words" data-es="Frases">Words</a><a href="#contact" data-es="Contacto">Contact</a>
+  </div>
+  <div class="nav-btns">
+    <button class="iconbtn" id="langBtn" title="Español / English" data-cursor>ES</button>
+    <button class="iconbtn" id="themeBtn" title="Theme" data-cursor>☾</button>
+    <a class="cta-cv" href="assets/cv-2026-en.pdf" data-cv download target="_blank" rel="noopener" data-cursor>CV ↗</a>
+  </div>
+</div></nav>
+
+<!-- Hero -->
+<header class="hero" id="top">
+  <div id="clay3d"></div>
+  <div class="hero-glow g1"></div><div class="hero-glow g2"></div><div class="hero-glow g3"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow" data-es="<span class='dot'></span> Portafolio · STEM &amp; Liderazgo · 2026"><span class="dot"></span> Portfolio · STEM &amp; Leadership · 2026</span>
+    <h1 id="heroName">José Emanuel<br><span class="accent">Cavazos Quintanilla</span></h1>
+    <p class="hero-sub" data-es="Estudiante STEM, líder y creador.">STEM student, leader and builder.</p>
+    <p class="hero-quote" data-es="«Soy lo que pasa cuando la lógica y la imaginación dejan de pelear.»">“I'm what happens when logic and imagination stop fighting.”</p>
+    <div class="hero-cta">
+      <a href="#robotics" class="btn btn-primary" data-cursor data-es="Mira mi trabajo →">See my work →</a>
+      <a href="#contact" class="btn btn-ghost" data-cursor data-es="Contacto">Contact</a>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL<div class="bar"></div></div>
+</header>
+
+<!-- 01 About -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <span class="label reveal" data-es="01 — Sobre mí">01 — About</span>
+    <div class="about-grid">
+      <div>
+        <h2 class="reveal" data-es="Cuando algo parece imposible, busco el camino que nadie más puede ver.">When something seems impossible, I look for the path no one else can see.</h2>
+        <p class="lead reveal" data-es="Soy un estudiante de preparatoria al que le apasiona STEAM, el liderazgo y ayudar a los demás. Una de mis metas en la vida es cambiar el mundo para bien. A veces mis amigos y familia dicen que soy muy ambicioso, pero creo que si no pongo el listón alto, nadie más lo hará por mí.">I'm a high-school student who loves STEAM, leadership, and helping others. One of my goals in life is to change the world for the better. Sometimes my friends and family say I'm very ambitious — but I think that if I don't set the bar high, no one else will do it for me.</p>
+        <p class="lead reveal" data-es="Disfruto crear startups e inventos pequeños que me obligan a aprender, y entrar a cualquier competencia o voluntariado que pueda.">I enjoy creating startups and little inventions that push me to learn, and entering any competition or volunteering I can.</p>
+      </div>
+      <div class="about-portrait reveal">
+        <img src="assets/portrait-pro.jpg" alt="Portrait of José Emanuel Cavazos" data-parallax="0.12">
+        <div class="blob-badge" data-es="STEAM + Liderazgo">STEAM + Leadership</div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat clay reveal"><div class="n" data-count="7725">7725</div><div class="t" data-es="Equipo FRC · Nuts &amp; Volts">FRC team · Nuts &amp; Volts</div></div>
+      <div class="stat clay reveal"><div class="n" data-count="2">0</div><div class="t" data-es="Temporadas en la cancha FRC">Seasons on the FRC field</div></div>
+      <div class="stat clay reveal"><div class="n" data-count="3" data-suffix="+">0</div><div class="t" data-es="Herramientas CAD dominadas">CAD tools mastered</div></div>
+      <div class="stat clay reveal"><div class="n" data-count="1">0</div><div class="t" data-es="Perro volviendo a caminar">Dog getting back on its feet</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 Leadership -->
+<section class="sec" id="leadership">
+  <div class="wrap">
+    <span class="label reveal" data-es="02 — Liderazgo y crecimiento">02 — Leadership &amp; Growth</span>
+    <h2 class="reveal" data-es="Iniciativa, trabajo en equipo y la capacidad de liderar cuando importa.">Initiative, teamwork, and the ability to lead when it counts.</h2>
+    <div class="cards">
+      <article class="card clay reveal">
+        <div class="ph"><img src="assets/unidos-mentoring.jpg" alt="Pepe at Verano Unidos mentoring a child"></div>
+        <div class="bd"><span class="tag">Verano Unidos · 2025</span><h3 data-es="Hacer la diferencia">Making the difference</h3>
+        <p data-es="Fui parte de «Verano Unidos», un programa de voluntariado en México que ayuda a personas con discapacidad a hacer cosas como festejar, jugar e ir al cine. Aprendí muchísimo, sobre todo paciencia y empatía.">I was part of "Verano Unidos," a volunteer program in Mexico that helps people with disabilities do things like party, play, and go to the movies. I learned a lot — patience and empathy above all.</p></div>
+      </article>
+      <article class="card clay no-img reveal">
+        <div class="bd"><span class="tag">SeLíder</span><h3 data-es="Seminario de liderazgo — SeLíder">Leadership seminar — SeLíder</h3>
+        <p data-es="Asistí a un seminario que cambió mi vida. Antes era líder pero sin dirección; me ayudaron a construir un camino para afinar mis habilidades.">I attended a seminar that changed my life. Before, I was a leader but without direction — they helped me build a path to sharpen my skills.</p></div>
+      </article>
+      <article class="card clay no-img reveal">
+        <div class="bd"><span class="tag" data-es="Equipo y proyectos">Team &amp; Projects</span><h3 data-es="Roles de liderazgo">Leadership roles</h3>
+        <p data-es="Creo que un líder no es necesariamente un capitán, sino alguien que empuja a todos a ser mejores. Por eso siempre trato de dar el ejemplo correcto para mi equipo, para que todos mejoremos.">I think a leader isn't necessarily a captain, but someone who pushes everyone to be better. That's why I always try to set the right example for my team, to make us all better.</p></div>
+      </article>
+      <article class="card clay reveal">
+        <div class="ph"><img src="assets/unidos-jovenes.jpg" alt="Pepe with a participant of the Jóvenes program"></div>
+        <div class="bd"><span class="tag" data-es="Unidos 2026 · Jóvenes · Aliado">Unidos 2026 · Jóvenes · Ally</span><h3 data-es="Aliado — Programa Jóvenes">Ally — Jóvenes program</h3>
+        <p data-es="Uno a uno, acompañé a un participante toda la semana: salidas, juegos, comidas y películas. Ser aliado no es cuidar a alguien, es estar a su lado.">One-on-one, I accompanied a participant through the whole week — outings, games, meals and movies. Being an ally isn't looking after someone, it's standing beside them.</p></div>
+      </article>
+      <article class="card clay reveal">
+        <div class="ph"><img src="assets/unidos-jr-staff.jpg" alt="Pepe as staff with children of the Unidos Jr program"></div>
+        <div class="bd"><span class="tag">Unidos 2026 · Jr · Staff</span><h3 data-es="Staff — Programa Jr">Staff — Jr program</h3>
+        <p data-es="Logística, seguridad y actividades para los más pequeños. Aquí aprendí a resolver rápido y a mantener la energía del equipo cuando el día se hace largo.">Logistics, safety and activities for the youngest kids. This is where I learned to solve things fast and keep the team's energy up when the day gets long.</p></div>
+      </article>
+      <article class="card clay reveal">
+        <div class="ph"><img src="assets/unidos-accompany.jpg" alt="Pepe accompanying a young person at Verano Unidos"></div>
+        <div class="bd"><span class="tag" data-es="Voluntariado · Unidos 2025">Volunteering · Unidos 2025</span><h3 data-es="Estar para los demás">Showing up for others</h3>
+        <p data-es="Pensé que estaba ayudando, pero ellos me ayudaron más. Alegraron mi día y me hicieron entender que aun cuando las cosas están mal, puedes hacer las cosas bien.">I thought I was helping people, but they helped me more. They lit up my day and helped me understand that even when things are bad, you can still do things right.</p></div>
+      </article>
+    </div>
+
+    <div class="strip-head">
+      <div><span class="label reveal" style="margin:0" data-es="Momentos · Verano Unidos">Moments · Verano Unidos</span></div>
+      <span style="color:var(--faint);font-size:13px" class="reveal" data-es="arrastra →">drag →</span>
+    </div>
+    <div class="strip reveal">
+      <figure><img src="assets/unidos-allies-walking.jpg" alt="Two Unidos allies walking with the group"><figcaption data-es="Aliados caminando juntos">Allies walking together</figcaption></figure>
+      <figure><img src="assets/unidos-trampoline.jpg" alt="Unidos participants at the trampoline park"><figcaption data-es="Parque de trampolines">Trampoline park</figcaption></figure>
+      <figure><img src="assets/unidos-cinema.jpg" alt="Unidos Jr group at the cinema"><figcaption data-es="Día de cine">Movie day</figcaption></figure>
+      <figure><img src="assets/unidos-group-stairs.jpg" alt="Full Verano Unidos group photo on the stairs"><figcaption data-es="Todo el equipo">The whole crew</figcaption></figure>
+      <figure><img src="assets/unidos-participant.jpg" alt="Pepe with a participant of Verano Unidos"><figcaption data-es="Lado a lado">Side by side</figcaption></figure>
+      <figure><img src="assets/unidos-ally-team.jpg" alt="Verano Unidos ally team"><figcaption data-es="Equipo de aliados">Ally team</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Statement interstitial -->
+<section class="statement">
+  <div class="bgimg"><img src="assets/frc-cape.jpg" alt="Pepe in the team cape at a competition" data-parallax="0.2"></div>
+  <div class="in">
+    <div class="k">NUTS &amp; VOLTS · 7725</div>
+    <h2 data-es="Cada vez.<br>Cada partido.">Every time.<br>Every match.</h2>
+    <p data-es="Cuando entro a un partido, todo lo demás desaparece, y recuerdo todo el trabajo que costó y las noches que le metí. Cuando entro, siempre lo doy todo.">When I go into a match everything else disappears — and I remember all the work it took, and the nights I put in for it. When I enter, I always give everything.</p>
+  </div>
+</section>
+
+<!-- 03 Robotics -->
+<section class="sec" id="robotics">
+  <div class="wrap">
+    <span class="label reveal" data-es="03 — Robótica y competencia">03 — Robotics &amp; Competition</span>
+    <h2 class="reveal" data-es="Donde construyo, fallo, ajusto y vuelvo a competir.">Where I build, fail, adjust, and compete again.</h2>
+    <p class="lead reveal" data-es="Años de experiencia en robótica de competencia, desde los armados de secundaria hasta la cancha de FRC.">Years of experience in competition robotics — from middle-school builds to the FRC field.</p>
+    <div class="feat">
+      <div class="big reveal">
+        <img src="assets/frc-field-walk.jpg" alt="Pepe and the driver walking onto the competition field">
+        <div class="feat-cap"><span class="tag">Nuts &amp; Volts 7725 · FRC</span><h3 data-es="Piloto de estrategia y Jugador humano">Strategy Driver &amp; Human Player</h3></div>
+      </div>
+      <div class="subfeat reveal">
+        <img src="assets/robot-7725.jpg" alt="Robot 7725 on the competition field">
+        <div class="ov"><span class="tag" data-es="El robot">The Robot</span><h3 data-es="Construido temporada tras temporada">Built season after season</h3>
+        <p data-es="Una máquina diseñada y construida por el equipo, iterada, rota y reconstruida cada año.">A machine designed and built by the team — iterated, broken, and rebuilt every year.</p></div>
+      </div>
+      <div class="subfeat reveal">
+        <img src="assets/los-grises-trophy.jpg" alt="Pepe holding a trophy in his Los Grises Robotics shirt">
+        <div class="ov"><span class="tag">Los Grises Robotics · TMR</span><h3 data-es="Donde todo empezó">Where it all started</h3>
+        <p data-es="Mi equipo de secundaria. Competimos en el Torneo Mexicano de Robótica (TMR).">My middle-school team. We competed in the Mexican Robotics Tournament (TMR).</p></div>
+      </div>
+    </div>
+    <p class="lead reveal" data-es="En la FIRST Robotics Competition tengo dos posiciones de liderazgo en mi equipo: jugador humano en primer año y piloto de estrategia en segundo, ganadas por mi esfuerzo, liderazgo y temple en situaciones de presión.">In the FIRST Robotics Competition I hold two leadership positions on my team: human player in my freshman year, and Strategy Driver in my sophomore year — earned through effort, leadership, and composure in tense situations.</p>
+    <div class="strip reveal">
+      <figure><img src="assets/frc-match.jpg" alt="The team in action during a match"><figcaption data-es="En pleno partido">Mid-match</figcaption></figure>
+      <figure><img src="assets/frc-crew.jpg" alt="Pepe with his Nuts & Volts crew"><figcaption data-es="El equipo">The crew</figcaption></figure>
+      <figure><img src="assets/frc-stands.jpg" alt="Pepe with his Nuts & Volts team in the stands"><figcaption data-es="En las gradas">In the stands</figcaption></figure>
+      <figure><img src="assets/frc-allied.jpg" alt="Pepe with allied teams at a competition"><figcaption data-es="Equipos aliados">Allied teams</figcaption></figure>
+    </div>
+    <div class="strip-head"><div><span class="label reveal" style="margin:0" data-es="En la cancha · Partidos del 7725">On the field · 7725 match footage</span></div></div>
+    <div class="videos reveal">
+      <div class="video-card">
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/I4mDV1xojRk" title="Nuts &amp; Volts 7725 — match footage" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <a class="vlink" href="https://youtu.be/I4mDV1xojRk" target="_blank" rel="noopener" data-cursor data-es="Partido 1 · Ver en YouTube ↗">Match 1 · Watch on YouTube ↗</a>
+      </div>
+      <div class="video-card">
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/FyC5OHN7QJo" title="Nuts &amp; Volts 7725 — match footage" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <a class="vlink" href="https://youtu.be/FyC5OHN7QJo" target="_blank" rel="noopener" data-cursor data-es="Partido 2 · Ver en YouTube ↗">Match 2 · Watch on YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 Projects -->
+<section class="sec" id="projects">
+  <div class="wrap">
+    <span class="label reveal" data-es="04 — Proyectos y experiencia">04 — Projects &amp; Experience</span>
+    <h2 class="reveal" data-es="Construir con propósito, y empezar, aunque no siempre salga.">Building with purpose — and starting, even when it doesn't always work out.</h2>
+    <div class="cards">
+      <article class="card clay reveal">
+        <div class="ph"><img src="assets/dog-prosthesis.jpg" alt="Pepe with his dog"></div>
+        <div class="bd"><span class="tag" data-es="En progreso">In Progress</span><h3 data-es="Prótesis para caminar para perros salchicha">Walking prosthesis for dachshunds</h3>
+        <p data-es="Siempre he amado a los animales: perros, erizos, geckos, aves, gatos, gallinas y hámsters. Cuando vi al perro de mi tía que no podía caminar, decidí construirle una prótesis.">I've always loved animals — dogs, hedgehogs, geckos, birds, cats, chickens, hamsters. When I saw my aunt's dog who couldn't walk, I decided to build a prosthesis.</p></div>
+      </article>
+      <article class="card clay reveal">
+        <div class="ph" style="background:#fff;display:grid;place-items:center"><img src="assets/efica-logo.png" alt="Efica logo" style="object-fit:contain;padding:22px"></div>
+        <div class="bd"><span class="tag" data-es="Experiencia">Experience</span><h3>Efica</h3>
+        <p data-es="Este verano empecé a trabajar en esta empresa que fabrica líneas de manufactura para grandes empresas. Aprendí CAD, a operar maquinaria CNC y soldadura. Verlo en persona es una educación completa.">This summer I started working at this company that builds manufacturing lines for big enterprises. I've learned CAD, operating CNC machinery, and soldering. Seeing it firsthand is a complete education.</p></div>
+      </article>
+      <article class="card clay reveal">
+        <div class="ph" style="background:#fff;display:grid;place-items:center"><img src="assets/nfc-keychain.png" alt="NFC keychain designed in CAD" style="object-fit:contain;padding:14px"></div>
+        <div class="bd"><span class="tag" data-es="Proyecto pasado">Past Project</span><h3 data-es="Startup de llaveros NFC">NFC keychain startup</h3>
+        <p data-es="Una startup temporal pensada no solo para generar ingresos, sino para aprender habilidades que algún día serán clave para lanzar un negocio más sólido.">A temporary startup meant not only to generate income, but to learn skills that will one day be crucial for launching a more solid venture.</p></div>
+      </article>
+      <article class="card clay reveal">
+        <div class="ph"><img src="assets/electronics-repair.jpg" alt="Pepe repairing electronics in the workshop"></div>
+        <div class="bd"><span class="tag" data-es="Pasatiempo">Hobby</span><h3 data-es="Reparación de electrónicos">Electronics repair</h3>
+        <p data-es="En mi tiempo libre me encanta abrir electrónicos e intentar arreglarlos. A veces no puedo, pero cuando sí, soy feliz, porque aprendí y ayudé a alguien.">In my free time I love to open up electronics and try to fix them. Sometimes I can't — but when I can, I'm happy, because I learned and helped someone.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 05 Skills -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <span class="label reveal" data-es="05 — Habilidades técnicas">05 — Technical Skills</span>
+    <h2 class="reveal" data-es="Adaptándome a cualquier entorno.">Adapting to any environment.</h2>
+    <div class="skill-cols">
+      <div class="skill-col clay reveal">
+        <div class="h" data-es="Diseño / CAD">Design / CAD</div>
+        <div class="skill"><span class="nm">Onshape</span><span class="lv p" data-es="Principal">Primary</span></div>
+        <div class="skill"><span class="nm">Fusion 360</span><span class="lv" data-es="Sólido">Solid</span></div>
+        <div class="skill"><span class="nm">SolidWorks</span><span class="lv" data-es="Sólido">Solid</span></div>
+      </div>
+      <div class="skill-col clay reveal">
+        <div class="h" data-es="Mecánica">Mechanical</div>
+        <div class="skill"><span class="nm" data-es="Soldadura de acero">Steel welding</span><span class="lv" data-es="Taller">Workshop</span></div>
+        <div class="skill"><span class="nm" data-es="Maquinado y fabricación">Machining &amp; fab</span><span class="lv" data-es="Taller">Workshop</span></div>
+        <div class="skill" style="border:none"><span class="nm" style="font-size:13.5px;color:var(--muted);font-weight:500" data-es="De la idea en CAD a la pieza física: corto, sueldo y ensamblo.">From CAD idea to physical part: I cut, weld, and assemble.</span></div>
+      </div>
+      <div class="skill-col clay reveal">
+        <div class="h" data-es="Electrónica">Electronics</div>
+        <div class="skill"><span class="nm">Arduino</span><span class="lv" data-es="Sólido">Solid</span></div>
+        <div class="skill"><span class="nm" data-es="Soldadura de estaño">Iron soldering</span><span class="lv p" data-es="Avanzado">Advanced</span></div>
+        <div class="skill"><span class="nm">ESP32 · Raspberry Pi</span><span class="lv" data-es="Aprendiendo">Learning</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Personal -->
+<section class="sec" id="personal">
+  <div class="wrap">
+    <span class="label reveal" data-es="06 — Algo personal">06 — Something Personal</span>
+    <div class="personal">
+      <figure class="reveal"><img src="assets/personal-bird.jpg" alt="Pepe with his bird" data-parallax="0.1"></figure>
+      <figure class="reveal"><img src="assets/personal-dog.jpg" alt="Pepe with his dog" data-parallax="0.15"></figure>
+      <div class="txt">
+        <h2 class="reveal" style="font-size:clamp(26px,3.6vw,40px)" data-es="Donde otros ven un límite, yo veo una oportunidad.">When others see a limit, I see an opportunity.</h2>
+        <p class="lead reveal" data-es="Creo firmemente que la determinación es uno de los rasgos que definen quién soy. Me atraen los proyectos con propósito real, como ayudar a perros con problemas de cadera a volver a caminar, y me encanta resolver problemas con ideas únicas que rompen la norma.">I strongly believe determination is one of the defining features that shape who I am. I'm drawn to projects with real purpose — like helping dogs with hip problems walk again — and I love solving problems with unique ideas that break the norm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 Words -->
+<section class="sec" id="words">
+  <div class="wrap">
+    <span class="label reveal" data-es="07 — Frases que me guían">07 — Words I Live By</span>
+    <div class="quotes">
+      <div class="quote clay reveal"><div class="mark">“</div><p data-es="Las personas lo bastante locas como para creer que pueden cambiar el mundo son las que lo logran.">The people who are crazy enough to think they can change the world are the ones who do.</p><div class="by">— Steve Jobs</div></div>
+      <div class="quote clay reveal"><div class="mark">“</div><p data-es="Apunta a la luna. Aunque falles, caerás entre las estrellas.">Shoot for the moon. Even if you miss, you'll land among the stars.</p><div class="by">— Norman Vincent Peale</div></div>
+      <div class="quote clay reveal"><div class="mark">“</div><p data-es="El futuro pertenece a quienes creen en la belleza de sus sueños.">The future belongs to those who believe in the beauty of their dreams.</p><div class="by">— Eleanor Roosevelt</div></div>
+      <div class="quote clay reveal"><div class="mark">“</div><p data-es="Todos nuestros sueños pueden hacerse realidad si tenemos el valor de perseguirlos.">All our dreams can come true, if we have the courage to pursue them.</p><div class="by">— Walt Disney</div></div>
+      <div class="quote clay reveal"><div class="mark">“</div><p data-es="Los hombres que intentan algo y fallan son infinitamente mejores que los que no intentan nada y triunfan.">The men who try to do something and fail are infinitely better than those who try to do nothing and succeed.</p><div class="by">— Lloyd Jones</div></div>
+      <div class="quote clay reveal"><div class="mark">“</div><p data-es="Si tienes un sueño en el corazón y de verdad crees en él, corres el riesgo de que se haga realidad.">If you have a dream in your heart and truly believe in it, you run the risk that it will come true.</p><div class="by">— Walt Disney</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 Contact -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card clay reveal">
+      <div class="cc-blob ccb1"></div><div class="cc-blob ccb2"></div>
+      <span class="label" style="position:relative" data-es="08 — Contacto">08 — Contact</span>
+      <h2 data-es="Construyamos algo.">Let's build something.</h2>
+      <p class="lead" data-es="¿Una beca, una pasantía, un proyecto o solo hablar de ingeniería? Escríbeme.">A scholarship, an internship, a project, or just to talk engineering? Reach out.</p>
+      <br>
+      <a class="mail" href="mailto:Cavazos.joem@gmail.com" data-cursor>Cavazos.joem@gmail.com</a>
+      <div class="socials">
+        <a class="soc" href="assets/cv-2026-en.pdf" data-cv download target="_blank" rel="noopener" data-cursor data-es="Ver mi CV ↗">View my CV ↗</a>
+        <a class="soc" href="https://www.linkedin.com/in/jose-emanuel-cavazos-quintanilla-220a7b357/" target="_blank" rel="noopener" data-cursor>LinkedIn ↗</a>
+        <a class="soc" href="https://instagram.com/pepe.cavq" target="_blank" rel="noopener" data-cursor>Instagram ↗</a>
+        <a class="soc" href="https://github.com/pepecavq" target="_blank" rel="noopener" data-cursor>GitHub ↗</a>
+        <a class="soc" href="https://wa.me/528110229411" target="_blank" rel="noopener" data-cursor>WhatsApp ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><b style="font-family:Poppins;color:var(--ink)">José Emanuel Cavazos Quintanilla</b></div>
+    <div>
+      <a href="https://www.linkedin.com/in/jose-emanuel-cavazos-quintanilla-220a7b357/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://instagram.com/pepe.cavq" target="_blank" rel="noopener">@pepe.cavq</a>
+      <a href="https://github.com/pepecavq" target="_blank" rel="noopener">pepecavq</a>
+      <a href="https://wa.me/528110229411" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div>© 2026</div>
+  </div>
+</footer>
+
+<!-- Libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+/* ---------- Preloader ---------- */
+window.addEventListener('load',()=>{ setTimeout(()=>document.getElementById('pre').classList.add('done'),700); });
+
+const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const isMobile=matchMedia('(max-width:820px)').matches;
+
+/* Procedural studio environment (for glass/mirror reflections) — no external assets */
+function makeStudioEnv(renderer){
+  const c=document.createElement('canvas'); c.width=512; c.height=256;
+  const x=c.getContext('2d');
+  const g=x.createLinearGradient(0,0,0,256);
+  g.addColorStop(0,'#ffffff'); g.addColorStop(.42,'#d7dde5'); g.addColorStop(.58,'#aeb7c3'); g.addColorStop(1,'#2f333b');
+  x.fillStyle=g; x.fillRect(0,0,512,256);
+  function spot(cx,cy,r,col){const rg=x.createRadialGradient(cx,cy,0,cx,cy,r);rg.addColorStop(0,col);rg.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=rg;x.beginPath();x.arc(cx,cy,r,0,7);x.fill();}
+  spot(110,55,95,'rgba(255,255,255,.95)');
+  spot(410,70,80,'rgba(255,238,214,.75)');
+  spot(300,205,130,'rgba(150,180,220,.55)');
+  spot(230,140,60,'rgba(210,180,255,.4)');
+  // crisp studio softbox streaks → mirror-like highlights
+  x.save(); x.translate(256,88); x.rotate(-.18); x.fillStyle='rgba(255,255,255,.98)'; x.fillRect(-280,-9,560,15); x.restore();
+  x.save(); x.translate(256,168); x.rotate(.14); x.fillStyle='rgba(255,244,224,.7)'; x.fillRect(-280,-6,560,11); x.restore();
+  const tex=new THREE.CanvasTexture(c); tex.mapping=THREE.EquirectangularReflectionMapping;
+  const pmrem=new THREE.PMREMGenerator(renderer); pmrem.compileEquirectangularShader();
+  const rt=pmrem.fromEquirectangular(tex); tex.dispose(); pmrem.dispose();
+  return rt.texture;
+}
+function isDarkTheme(){const d=document.documentElement.getAttribute('data-theme');if(d==='dark')return true;if(d==='light')return false;return matchMedia('(prefers-color-scheme:dark)').matches;}
+function glassMaterial(){
+  return new THREE.MeshPhysicalMaterial({
+    color:new THREE.Color('#eef3fa'), metalness:1, roughness:.035,
+    clearcoat:1, clearcoatRoughness:.06, envMapIntensity:1.7,
+    transparent:true, opacity:.92, iridescence:.35, iridescenceIOR:1.3, iridescenceThicknessRange:[120,420]
+  });
+}
+
+/* ---------- Language (ES / EN) ---------- */
+const langBtn=document.getElementById('langBtn');
+function applyLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-es]').forEach(el=>{
+    if(el.dataset.en===undefined) el.dataset.en=el.innerHTML;
+    el.innerHTML = (l==='es') ? el.dataset.es : el.dataset.en;
+  });
+  document.querySelectorAll('[data-cv]').forEach(a=>{
+    a.href = (l==='es') ? 'assets/cv-2026-es.pdf' : 'assets/cv-2026-en.pdf';
+    a.setAttribute('download', (l==='es') ? 'CV - Jose Emanuel Cavazos (ES).pdf' : 'CV - Jose Emanuel Cavazos (EN).pdf');
+  });
+  langBtn.textContent = (l==='es') ? 'EN' : 'ES';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+let startLang='en';
+try{const saved=localStorage.getItem('lang');
+  startLang = saved ? saved : ((navigator.language||'').toLowerCase().startsWith('es')?'es':'en');
+}catch(e){}
+applyLang(startLang);
+langBtn.addEventListener('click',()=>applyLang(document.documentElement.lang==='es'?'en':'es'));
+
+/* ---------- Theme ---------- */
+const themeBtn=document.getElementById('themeBtn');
+const setTheme=t=>{document.documentElement.setAttribute('data-theme',t);themeBtn.textContent=t==='dark'?'☀':'☾';try{localStorage.setItem('theme',t)}catch(e){}};
+try{const s=localStorage.getItem('theme');if(s)setTheme(s);}catch(e){}
+themeBtn.addEventListener('click',()=>setTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark'));
+
+/* ---------- Custom cursor ---------- */
+if(matchMedia('(hover:hover)').matches){
+  const c=document.querySelector('.cursor'),d=document.querySelector('.cursor-d');
+  let x=0,y=0,dx=0,dy=0;
+  addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY;c.style.transform=`translate(${x}px,${y}px) translate(-50%,-50%)`;});
+  const loop=()=>{dx+=(x-dx)*.15;dy+=(y-dy)*.15;d.style.transform=`translate(${dx}px,${dy}px) translate(-50%,-50%)`;requestAnimationFrame(loop);};loop();
+  document.querySelectorAll('[data-cursor],a,button').forEach(el=>{el.addEventListener('mouseenter',()=>d.classList.add('hot'));el.addEventListener('mouseleave',()=>d.classList.remove('hot'));});
+}
+
+/* ---------- Ambient mouse-reactive clay layer (always on, every section) ---------- */
+(function(){
+  const cv=document.getElementById('ambient'); if(!cv) return;
+  const ctx=cv.getContext('2d'); const dpr=Math.min(devicePixelRatio||1,1.5);
+  let W=0,H=0;
+  function vw(){return innerWidth||document.documentElement.clientWidth||0;}
+  function vh(){return innerHeight||document.documentElement.clientHeight||0;}
+  function resize(){const w=vw(),h=vh();if(!w||!h)return;W=cv.width=Math.floor(w*dpr);H=cv.height=Math.floor(h*dpr);cv.style.width=w+'px';cv.style.height=h+'px';}
+  resize(); addEventListener('resize',resize);
+  document.addEventListener('visibilitychange',resize);
+  let mx=vw()/2, my=vh()/2;
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;},{passive:true});
+  addEventListener('touchmove',e=>{if(e.touches[0]){mx=e.touches[0].clientX;my=e.touches[0].clientY;}},{passive:true});
+  // sober palette: accent + muted neutrals only
+  function col(){const s=getComputedStyle(document.documentElement);
+    return [s.getPropertyValue('--terra'),s.getPropertyValue('--lav'),s.getPropertyValue('--terra'),s.getPropertyValue('--teal')].map(c=>c.trim()||'#C1613B');}
+  const blobs=[{ox:0,oy:0,x:mx,y:my,r:.10,lag:.24,al:1.6},
+               {ox:0,oy:0,x:mx,y:my,r:.17,lag:.17,al:1.05},
+               {ox:-.03,oy:-.02,x:mx,y:my,r:.27,lag:.11,al:.72},
+               {ox:.04,oy:.04,x:mx,y:my,r:.36,lag:.07,al:.5}];
+  function hex2rgb(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const n=parseInt(h,16);return[n>>16&255,n>>8&255,n&255];}
+  let t=0;
+  function draw(){
+    t+=0.016;
+    if(!W || cv.width!==Math.floor(vw()*dpr)) resize();
+    if(!W){requestAnimationFrame(draw);return;}
+    const dark=document.documentElement.getAttribute('data-theme')==='dark'
+      || (!document.documentElement.getAttribute('data-theme') && matchMedia('(prefers-color-scheme:dark)').matches);
+    ctx.clearRect(0,0,W,H);
+    ctx.globalCompositeOperation = dark ? 'screen' : 'multiply';
+    const cols=col(); const iw=vw(), ih=vh(); const vmax=Math.max(iw,ih);
+    blobs.forEach((b,i)=>{
+      const tx=mx + b.ox*iw + Math.sin(t*0.7+i*1.7)*46;
+      const ty=my + b.oy*ih + Math.cos(t*0.6+i*2.1)*46;
+      b.x+=(tx-b.x)*b.lag; b.y+=(ty-b.y)*b.lag;
+      const R=(b.r*vmax*0.9)*dpr; const cx=b.x*dpr, cy=b.y*dpr;
+      const [r,g,bl]=hex2rgb(cols[i%cols.length]);
+      const grd=ctx.createRadialGradient(cx,cy,0,cx,cy,R);
+      const a=(dark?0.72:0.5)*b.al;
+      grd.addColorStop(0,`rgba(${r},${g},${bl},${a})`);
+      grd.addColorStop(1,`rgba(${r},${g},${bl},0)`);
+      ctx.fillStyle=grd; ctx.beginPath(); ctx.arc(cx,cy,R,0,Math.PI*2); ctx.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ---------- Magnetic tilt on clay cards (mouse-reactive everywhere) ---------- */
+if(matchMedia('(hover:hover)').matches && !reduced){
+  document.querySelectorAll('.card, .quote, .skill-col, .stat, .subfeat, .about-portrait').forEach(el=>{
+    el.style.transition='transform .3s cubic-bezier(.2,.8,.2,1)';
+    el.addEventListener('mousemove',e=>{
+      const r=el.getBoundingClientRect();
+      const px=(e.clientX-r.left)/r.width-.5, py=(e.clientY-r.top)/r.height-.5;
+      el.style.transform=`perspective(800px) rotateX(${-py*5}deg) rotateY(${px*5}deg) translateY(-4px)`;
+    });
+    el.addEventListener('mouseleave',()=>{el.style.transform='';});
+  });
+}
+
+/* ---------- Smooth scroll (Lenis) + GSAP ---------- */
+let lenis;
+if(window.Lenis && !reduced){
+  lenis=new Lenis({lerp:.09,wheelMultiplier:1});
+  lenis.on('scroll',()=>{if(window.ScrollTrigger)ScrollTrigger.update();});
+  const raf=t=>{lenis.raf(t);requestAnimationFrame(raf);};requestAnimationFrame(raf);
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;e.preventDefault();
+  if(lenis)lenis.scrollTo(t,{offset:-20});else t.scrollIntoView({behavior:'smooth'});
+}));
+
+/* Progress bar */
+const prog=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight);prog.style.width=(p*100)+'%';},{passive:true});
+
+/* ---------- GSAP reveals ---------- */
+if(window.gsap && window.ScrollTrigger){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.set('#heroName',{opacity:0,y:60});
+  gsap.to('#heroName',{opacity:1,y:0,duration:1.1,ease:'power4.out',delay:.85});
+  gsap.from('.eyebrow,.hero-sub,.hero-quote,.hero-cta',{opacity:0,y:30,duration:.9,stagger:.12,ease:'power3.out',delay:1.05});
+  setTimeout(()=>{document.querySelectorAll('#heroName,.eyebrow,.hero-sub,.hero-quote,.hero-cta').forEach(el=>{if(getComputedStyle(el).opacity<1){el.style.opacity='1';el.style.transform='none';}});},2600);
+
+  if(!reduced){
+    document.querySelectorAll('.reveal').forEach(el=>{
+      gsap.fromTo(el,{opacity:0,y:52},{opacity:1,y:0,duration:1,ease:'power3.out',
+        scrollTrigger:{trigger:el,start:'top 86%'}});
+    });
+    document.querySelectorAll('[data-parallax]').forEach(el=>{
+      const s=parseFloat(el.dataset.parallax);
+      gsap.to(el,{yPercent:-s*100,ease:'none',scrollTrigger:{trigger:el.closest('section')||el,start:'top bottom',end:'bottom top',scrub:true}});
+    });
+    gsap.to('.statement .bgimg img',{scale:1.18,ease:'none',scrollTrigger:{trigger:'.statement',start:'top bottom',end:'bottom top',scrub:true}});
+    gsap.to('.hero-in',{y:-80,opacity:.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  }else{
+    document.querySelectorAll('.reveal').forEach(el=>el.style.opacity=1);
+  }
+
+  document.querySelectorAll('[data-count]').forEach(el=>{
+    const end=+el.dataset.count,suf=el.dataset.suffix||'';
+    ScrollTrigger.create({trigger:el,start:'top 88%',once:true,onEnter:()=>{
+      const o={v:0};gsap.to(o,{v:end,duration:1.6,ease:'power2.out',onUpdate:()=>{
+        el.textContent=(end>=1000?Math.floor(o.v):Math.round(o.v))+suf;}});
+    }});
+  });
+}
+
+/* ---------- Three.js clay blob (hero) — ready to swap for a .glb model ---------- */
+(function(){
+  if(!window.THREE) return;
+  const mount=document.getElementById('clay3d');
+  const renderer=new THREE.WebGLRenderer({alpha:true,antialias:!isMobile});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setSize(innerWidth,innerHeight);
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.15;
+  mount.appendChild(renderer.domElement);
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(45,innerWidth/innerHeight,.1,100);
+  camera.position.z=5.2;
+
+  function readTerra(){const s=getComputedStyle(document.documentElement);return s.getPropertyValue('--terra').trim()||'#C1613B';}
+  // Procedural spur gear — rounded bevels give it a clay/plasticine feel
+  function gearShape(teeth,rOut,rRoot,bore){
+    const s=new THREE.Shape(); const ta=Math.PI*2/teeth;
+    const P=(an,r)=>[Math.cos(an)*r,Math.sin(an)*r];
+    for(let i=0;i<teeth;i++){
+      const a=i*ta, a1=a+ta*0.24, a2=a+ta*0.5, a3=a+ta*0.74;
+      i===0?s.moveTo(...P(a,rRoot)):s.lineTo(...P(a,rRoot));
+      s.lineTo(...P(a1,rOut)); s.lineTo(...P(a2,rOut)); s.lineTo(...P(a3,rRoot));
+    }
+    s.closePath();
+    const bore_h=new THREE.Path(); bore_h.absarc(0,0,bore,0,Math.PI*2,true); s.holes.push(bore_h);
+    const N=5, br=(bore+rRoot)/2, hr=(rRoot-bore)*0.24;   // lightening holes on a bolt circle
+    for(let i=0;i<N;i++){const an=i/N*Math.PI*2 + 0.3; const p=new THREE.Path(); p.absarc(Math.cos(an)*br,Math.sin(an)*br,hr,0,Math.PI*2,true); s.holes.push(p);}
+    return s;
+  }
+  const geo=new THREE.ExtrudeGeometry(gearShape(18,1.15,0.9,0.34),
+    {depth:0.42,bevelEnabled:true,bevelThickness:0.1,bevelSize:0.09,bevelSegments:3,curveSegments:24});
+  geo.center();
+  scene.environment=makeStudioEnv(renderer);
+  const mat=glassMaterial();
+  const mesh=new THREE.Mesh(geo,mat);
+  mesh.scale.setScalar(isMobile?1.05:1.35);
+  mesh.position.x=isMobile?0:1.7;
+  mesh.position.y=isMobile?1.3:.2;
+  mesh.rotation.x=-0.5;
+  scene.add(mesh);
+
+  scene.add(new THREE.AmbientLight(0xeef4ff,.55));
+  const key=new THREE.DirectionalLight(0xf3f7ff,1.4);key.position.set(4,5,4);scene.add(key);
+  const fill=new THREE.DirectionalLight(0xa9c9ff,.55);fill.position.set(-5,-2,3);scene.add(fill);
+  const rim=new THREE.PointLight(0x7fa8e6,1.0,20);rim.position.set(-3,3,-4);scene.add(rim);
+
+  let mxx=0,myy=0,tmx=0,tmy=0;
+  addEventListener('mousemove',e=>{tmx=(e.clientX/innerWidth-.5);tmy=(e.clientY/innerHeight-.5);});
+  let scrollAmt=0;addEventListener('scroll',()=>{scrollAmt=scrollY/innerHeight;},{passive:true});
+
+  const clock=new THREE.Clock();
+  function frame(){
+    const t=clock.getElapsedTime();
+    if(innerWidth && Math.abs(camera.aspect-(innerWidth/innerHeight))>0.01){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);}
+    mxx+=(tmx-mxx)*.14;myy+=(tmy-myy)*.14;
+    mesh.rotation.z=t*.35;                 // the gear turns
+    mesh.rotation.x=-0.45+myy*1.2;         // vertical tilt (kept from going edge-on)
+    mesh.rotation.y=mxx*2.4;               // strong horizontal swing
+    mesh.position.y=(isMobile?1.3:.2)-scrollAmt*1.2;
+    const hue=0.58 - mxx*0.34, energy=Math.min(1,Math.hypot(mxx,myy)*3.2);
+    const dk=isDarkTheme();
+    mat.color.setHSL(hue, dk?0.30:0.62, dk?0.90:0.46);
+    mat.emissive.setHSL(hue,0.95,(dk?0.06:0.03)+energy*(dk?0.22:0.16));
+    mat.envMapIntensity=dk?1.7:1.25;
+    mat.iridescence=0.3+energy*0.7;
+    renderer.render(scene,camera);
+    requestAnimationFrame(frame);
+  }
+  frame();
+  addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+})();
+
+/* ---------- Full-page 3D clay parts (gears, nuts, ring) across all sections ---------- */
+(function(){
+  if(!window.THREE) return;
+  const cv=document.getElementById('scene3d'); if(!cv) return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const renderer=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:!isMobile});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,isMobile?1.5:2));
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.15;
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(45,1,.1,100); camera.position.z=6;
+  function size(){const w=innerWidth||1,h=innerHeight||1;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+  scene.add(new THREE.AmbientLight(0xeef4ff,.55));
+  const key=new THREE.DirectionalLight(0xf3f7ff,1.35);key.position.set(4,5,4);scene.add(key);
+  const fill=new THREE.DirectionalLight(0xa9c9ff,.5);fill.position.set(-5,-2,3);scene.add(fill);
+  const rim=new THREE.PointLight(0x7fa8e6,.9,25);rim.position.set(-3,3,-4);scene.add(rim);
+
+  scene.environment=makeStudioEnv(renderer);
+  const mat=glassMaterial();
+
+  function gearShape(teeth,rOut,rRoot,bore){const s=new THREE.Shape();const ta=Math.PI*2/teeth;const P=(an,r)=>[Math.cos(an)*r,Math.sin(an)*r];
+    for(let i=0;i<teeth;i++){const a=i*ta,a1=a+ta*.24,a2=a+ta*.5,a3=a+ta*.74;i===0?s.moveTo(...P(a,rRoot)):s.lineTo(...P(a,rRoot));s.lineTo(...P(a1,rOut));s.lineTo(...P(a2,rOut));s.lineTo(...P(a3,rRoot));}
+    s.closePath();const h=new THREE.Path();h.absarc(0,0,bore,0,Math.PI*2,true);s.holes.push(h);return s;}
+  function polyShape(sides,r,bore){const s=new THREE.Shape();for(let i=0;i<=sides;i++){const a=i/sides*Math.PI*2+Math.PI/sides;const x=Math.cos(a)*r,y=Math.sin(a)*r;i?s.lineTo(x,y):s.moveTo(x,y);}const h=new THREE.Path();h.absarc(0,0,bore,0,Math.PI*2,true);s.holes.push(h);return s;}
+  const exo={depth:.4,bevelEnabled:true,bevelThickness:.08,bevelSize:.07,bevelSegments:2,curveSegments:18};
+  const geoGear=new THREE.ExtrudeGeometry(gearShape(16,1.1,.86,.32),exo); geoGear.center();
+  const geoGearS=new THREE.ExtrudeGeometry(gearShape(12,1.0,.78,.30),exo); geoGearS.center();
+  const geoNut=new THREE.ExtrudeGeometry(polyShape(6,1.05,.58),Object.assign({},exo,{depth:.55,curveSegments:6})); geoNut.center();
+  const geoRing=new THREE.TorusGeometry(.8,.28,18,40);
+
+  const defs=[
+    {g:geoGear, a:.10, x: 2.1, s:1.05, sp:.45, ax:'z'},
+    {g:geoNut,  a:.17, x:-2.4, s:.95, sp:.35, ax:'y'},
+    {g:geoGearS,a:.24, x: 2.6, s:.90, sp:-.6, ax:'z'},
+    {g:geoRing, a:.31, x:-1.9, s:1.05,sp:.4,  ax:'x'},
+    {g:geoGear, a:.38, x: 2.2, s:1.20,sp:.5,  ax:'z'},
+    {g:geoNut,  a:.45, x:-2.5, s:.95, sp:-.4, ax:'y'},
+    {g:geoGearS,a:.52, x: 2.4, s:.95, sp:.6,  ax:'z'},
+    {g:geoRing, a:.59, x:-2.2, s:1.10,sp:-.35,ax:'x'},
+    {g:geoGear, a:.66, x: 2.2, s:1.15,sp:.42, ax:'z'},
+    {g:geoNut,  a:.73, x:-2.4, s:1.00,sp:.3,  ax:'y'},
+    {g:geoGearS,a:.80, x: 2.5, s:.90, sp:-.55,ax:'z'},
+    {g:geoRing, a:.87, x:-2.0, s:1.05,sp:.4,  ax:'x'},
+    {g:geoGear, a:.94, x: 2.1, s:1.10,sp:.5,  ax:'z'}
+  ];
+  const parts=defs.map(d=>{const m=new THREE.Mesh(d.g,mat);m.scale.setScalar(d.s);m.userData=d;scene.add(m);return m;});
+
+  let tmx=0,tmy=0,mvx=0,mvy=0;
+  addEventListener('mousemove',e=>{tmx=e.clientX/innerWidth-.5;tmy=e.clientY/innerHeight-.5;},{passive:true});
+  size(); addEventListener('resize',size);
+  const clock=new THREE.Clock();
+  function frame(){
+    if(innerWidth && Math.abs(camera.aspect-(innerWidth/innerHeight))>0.01) size();
+    const t=clock.getElapsedTime();
+    const doc=document.documentElement; const p=doc.scrollTop/Math.max(1,doc.scrollHeight-doc.clientHeight);
+    mvx+=(tmx-mvx)*.14; mvy+=(tmy-mvy)*.14;
+    const xMul=(innerWidth<820)?0.6:1;
+    // material reacts strongly to the mouse: cool tone shifts + emissive glow with movement
+    const hue=0.58 - mvx*0.34;
+    const energy=Math.min(1,Math.hypot(mvx,mvy)*3.2);
+    const dk=isDarkTheme();
+    mat.color.setHSL(hue, dk?0.30:0.62, dk?0.90:0.46);   // darker+saturated in light theme so it stands out
+    mat.emissive.setHSL(hue,0.95,(dk?0.06:0.03)+energy*(dk?0.22:0.16));
+    mat.envMapIntensity=dk?1.7:1.25;
+    mat.iridescence=0.3+energy*0.7;
+    parts.forEach(m=>{
+      const d=m.userData;
+      m.position.y=(p-d.a)*42;
+      m.position.x=d.x*xMul + mvx*2.1;
+      m.rotation.x=-0.4 + mvy*1.2;
+      m.rotation.y=0.35 + mvx*2.1;
+      m.rotation.z=0;
+      m.rotation[d.ax]+=t*d.sp;
+    });
+    renderer.render(scene,camera);
+    requestAnimationFrame(frame);
+  }
+  frame();
+})();
+</script>
+</body>
+</html>
