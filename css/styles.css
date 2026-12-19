@@ -303,3 +303,30 @@ ul { margin: 0; padding: 0; list-style: none; }
   .photo-card > img, .photo-card picture img { height: 260px; }
   .card-body { padding: 20px; }
 }
+
+/* ============================================================
+   03 Robótica
+   ============================================================ */
+.robo { display: flex; gap: var(--gap); align-items: stretch; }
+.robo-main { width: 440px; flex: none; display: flex; flex-direction: column; }
+.robo-main img { width: 100%; height: 560px; object-fit: cover; border-bottom: var(--line); }
+.robo-side { flex: 1; display: flex; flex-direction: column; gap: var(--gap); }
+.h-card { display: flex; flex: 1; align-items: stretch; }
+.h-card > picture img, .h-card > img { width: 260px; flex: none; height: auto; align-self: stretch; min-height: 260px; object-fit: cover; border-right: var(--line); }
+.h-card .card-body { justify-content: center; flex: 1; }
+.h-card .h3 { font-size: 28px; line-height: 1.15; }
+.robo-videos { margin-top: 40px; }
+
+@media (max-width: 960px) {
+  .robo { flex-direction: column; }
+  .robo-main { width: 100%; }
+  .robo-main img { height: 480px; }
+}
+@media (max-width: 640px) {
+  .robo-main img { height: 420px; }
+  .h-card { flex-direction: column; }
+  .h-card > picture img, .h-card > img { width: 100%; height: 320px; min-height: 0; border-right: 0; border-bottom: var(--line); }
+  .h-card .h3 { font-size: 24px; }
+  .robo-videos { flex-direction: column; align-items: stretch; }
+  .robo-videos .btn { justify-content: center; }
+}
