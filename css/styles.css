@@ -330,3 +330,27 @@ ul { margin: 0; padding: 0; list-style: none; }
   .robo-videos { flex-direction: column; align-items: stretch; }
   .robo-videos .btn { justify-content: center; }
 }
+
+/* ============================================================
+   04 Proyectos
+   ============================================================ */
+.projects { display: flex; flex-direction: column; gap: var(--gap); }
+.projects-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.p-media {
+  width: 240px; flex: none; display: flex; align-items: center; justify-content: center;
+  border-right: var(--line); background: var(--soft);
+}
+.p-media--ink { background: var(--ink); }
+.p-media img { width: 180px; height: auto; }
+.p-media--ink img { width: 200px; height: 200px; object-fit: contain; }
+.p-media--photo { background: none; }
+.p-media--photo img { width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 960px) {
+  .projects-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .projects .h-card { flex-direction: column; }
+  .p-media { width: 100%; height: 220px; border-right: 0; border-bottom: var(--line); }
+  .p-media--photo { height: 320px; }
+}
