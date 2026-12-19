@@ -148,7 +148,7 @@ ul { margin: 0; padding: 0; list-style: none; }
    ============================================================ */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 520px;
+  grid-template-columns: minmax(0, 1fr) 580px;
   min-height: min(100svh, 980px);
   background: var(--ink); color: var(--white);
   position: relative;
@@ -160,7 +160,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: 24px var(--pad-x) 32px;
 }
 .hero-photo { margin: 0; border-left: var(--line); position: relative; }
-.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+.hero-photo-tag { position: absolute; left: 24px; bottom: 24px; z-index: 2; background: var(--yellow); }
 
 .nav { display: flex; align-items: center; gap: 32px; position: relative; }
 .brand {
@@ -229,7 +230,7 @@ ul { margin: 0; padding: 0; list-style: none; }
    Pantallas medianas y chicas
    ============================================================ */
 @media (max-width: 1180px) {
-  .hero { grid-template-columns: minmax(0, 1fr) 420px; }
+  .hero { grid-template-columns: minmax(0, 1fr) 460px; }
   .nav-links { gap: 18px; }
 }
 /* Menú con botón por debajo de 1100px (8 enlaces + idioma + CV) */
@@ -251,7 +252,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 960px) {
   :root { --pad-x: 32px; --pad-y: 64px; }
   .hero { grid-template-columns: 1fr; min-height: 0; }
-  .hero-photo { border-left: 0; border-top: var(--line); height: 460px; }
+  .hero-photo { border-left: 0; border-top: var(--line); height: 600px; }
   .hero { grid-template-rows: auto; }
   .h2 { font-size: 44px; }
 }
@@ -263,7 +264,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   .hero-quote { font-size: 17px; }
   .hero .btn-row { flex-direction: column; align-items: stretch; width: 100%; }
   .hero .btn { justify-content: center; }
-  .hero-photo { height: 420px; }
+  .hero-photo { height: 500px; }
+  .hero-photo-tag { left: 16px; bottom: 16px; right: 16px; justify-content: flex-start; }
   .h2 { font-size: 36px; line-height: 1.11; }
   .h3 { font-size: 22px; }
   .lead { font-size: 17px; }
