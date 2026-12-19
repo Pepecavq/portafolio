@@ -56,17 +56,17 @@
     </nav>
 
     <div class="hero-copy">
-      <span class="tag" data-en="JECQ-00 · Portfolio 2026">JECQ-00 · Portafolio 2026</span>
-      <h1>STEM &amp; Leadership</h1>
-      <p class="hero-name" data-en="José Emanuel Cavazos Quintanilla. STEM student, leader and builder.">José Emanuel Cavazos Quintanilla. Estudiante STEM, líder y creador.</p>
-      <p class="hero-quote" data-en="“I'm what happens when logic and imagination stop fighting.”">«Soy lo que pasa cuando la lógica y la imaginación dejan de pelear.»</p>
-      <div class="btn-row">
+      <span class="tag intro" style="--i:0" data-en="JECQ-00 · Portfolio 2026">JECQ-00 · Portafolio 2026</span>
+      <h1 class="split" aria-label="STEM &amp; Leadership">STEM &amp; Leadership</h1>
+      <p class="hero-name intro" style="--i:4" data-en="José Emanuel Cavazos Quintanilla. STEM student, leader and builder.">José Emanuel Cavazos Quintanilla. Estudiante STEM, líder y creador.</p>
+      <p class="hero-quote intro" style="--i:5" data-en="“I'm what happens when logic and imagination stop fighting.”">«Soy lo que pasa cuando la lógica y la imaginación dejan de pelear.»</p>
+      <div class="btn-row intro" style="--i:6">
         <a class="btn btn--yellow" href="#robotica" data-en="See my work">Mira mi trabajo</a>
         <a class="btn btn--line-light" href="assets/cv-2026-es.pdf" data-cv target="_blank" rel="noopener" data-en="View my CV">Ver mi CV</a>
       </div>
     </div>
 
-    <p class="fig"><span class="mono" data-en="Fig. 01 · Walking onto the field with Nuts &amp; Volts 7725">Fig. 01 · Entrando a la cancha con Nuts &amp; Volts 7725</span></p>
+    <p class="fig intro" style="--i:7"><span class="mono" data-en="Fig. 01 · Walking onto the field with Nuts &amp; Volts 7725">Fig. 01 · Entrando a la cancha con Nuts &amp; Volts 7725</span></p>
   </div>
 
   <figure class="hero-photo">
@@ -82,20 +82,29 @@
 <section class="stats" aria-label="En números" data-en-aria="In numbers">
   <div class="card stat reveal">
     <span class="label">JECQ-S1</span>
-    <span class="stat-n">7725</span>
+    <span class="stat-n" data-count="7725">7725</span>
     <span data-en="FRC team · Nuts &amp; Volts">Equipo FRC · Nuts &amp; Volts</span>
   </div>
   <div class="card stat reveal">
     <span class="label">JECQ-S2</span>
-    <span class="stat-n">2</span>
+    <span class="stat-n" data-count="2">2</span>
     <span data-en="Seasons on the FRC field">Temporadas en la cancha FRC</span>
   </div>
   <div class="card stat reveal">
     <span class="label">JECQ-S3</span>
-    <span class="stat-n">3+</span>
+    <span class="stat-n" data-count="3" data-suffix="+">3+</span>
     <span data-en="CAD tools mastered">Herramientas CAD dominadas</span>
   </div>
 </section>
+
+
+<!-- ============ Banda de herramientas ============ -->
+<div class="marquee" aria-label="Herramientas" data-en-aria="Tools">
+  <div class="marquee-track">
+    <ul><li>Onshape</li><li>Fusion 360</li><li>SolidWorks</li><li data-en="Steel welding">Soldadura de acero</li><li data-en="Machining &amp; fab">Maquinado y fabricación</li><li>Arduino</li><li data-en="Iron soldering">Soldadura de estaño</li><li>ESP32</li><li>Raspberry Pi</li><li>FRC 7725</li></ul>
+    <ul aria-hidden="true"><li>Onshape</li><li>Fusion 360</li><li>SolidWorks</li><li data-en="Steel welding">Soldadura de acero</li><li data-en="Machining &amp; fab">Maquinado y fabricación</li><li>Arduino</li><li data-en="Iron soldering">Soldadura de estaño</li><li>ESP32</li><li>Raspberry Pi</li><li>FRC 7725</li></ul>
+  </div>
+</div>
 
 <!-- ============ 01 Sobre mí ============ -->
 <section class="section bg-yellow" id="sobre-mi" aria-labelledby="t-sobre-mi">
@@ -170,6 +179,57 @@
         <p class="lead" data-en="I think a leader isn't necessarily a captain, but someone who pushes everyone to be better. That's why I always try to set the right example for my team, to make us all better.">Creo que un líder no es necesariamente un capitán, sino alguien que empuja a todos a ser mejores. Por eso siempre trato de dar el ejemplo correcto para mi equipo, para que todos mejoremos.</p>
       </article>
     </div>
+    <div class="strip-head reveal">
+      <span class="label" data-en="Moments · Verano Unidos">Momentos · Verano Unidos</span>
+      <div class="strip-ctrl">
+        <button type="button" class="strip-btn" data-dir="-1" aria-label="Anterior" data-en-aria="Previous">←</button>
+        <button type="button" class="strip-btn" data-dir="1" aria-label="Siguiente" data-en-aria="Next">→</button>
+      </div>
+    </div>
+    <div class="strip reveal" data-gallery="unidos" tabindex="0" aria-label="Momentos · Verano Unidos" data-en-aria="Moments · Verano Unidos">
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-allies-walking-640.webp">
+          <img src="assets/img/unidos-allies-walking-640.jpg" data-full="assets/img/unidos-allies-walking-1200.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Dos aliados de Unidos caminando con el grupo" data-en-alt="Two Unidos allies walking with the group">
+        </picture>
+        <figcaption class="label" data-en="Allies walking together">Aliados caminando juntos</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-trampoline-640.webp">
+          <img src="assets/img/unidos-trampoline-640.jpg" data-full="assets/img/unidos-trampoline-1200.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Participantes de Unidos en el parque de trampolines" data-en-alt="Unidos participants at the trampoline park">
+        </picture>
+        <figcaption class="label" data-en="Trampoline park">Parque de trampolines</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-cinema-640.webp">
+          <img src="assets/img/unidos-cinema-640.jpg" data-full="assets/img/unidos-cinema-1200.webp" width="1086" height="724" loading="lazy" decoding="async" alt="Grupo de Unidos Jr en el cine" data-en-alt="Unidos Jr group at the cinema">
+        </picture>
+        <figcaption class="label" data-en="Movie day">Día de cine</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-group-stairs-640.webp">
+          <img src="assets/img/unidos-group-stairs-640.jpg" data-full="assets/img/unidos-group-stairs-1200.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Foto de todo el grupo de Verano Unidos en las escaleras" data-en-alt="Full Verano Unidos group photo on the stairs">
+        </picture>
+        <figcaption class="label" data-en="The whole crew">Todo el equipo</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-participant-640.webp">
+          <img src="assets/img/unidos-participant-640.jpg" data-full="assets/img/unidos-participant-1200.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Pepe con un participante de Verano Unidos" data-en-alt="Pepe with a participant of Verano Unidos">
+        </picture>
+        <figcaption class="label" data-en="Side by side">Lado a lado</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/unidos-ally-team-640.webp">
+          <img src="assets/img/unidos-ally-team-640.jpg" data-full="assets/img/unidos-ally-team-1200.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Equipo de aliados de Verano Unidos" data-en-alt="Verano Unidos ally team">
+        </picture>
+        <figcaption class="label" data-en="Ally team">Equipo de aliados</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -218,9 +278,46 @@
         </article>
       </div>
     </div>
+    <div class="strip-head reveal">
+      <span class="label" data-en="On the field · Nuts &amp; Volts 7725">En la cancha · Nuts &amp; Volts 7725</span>
+      <div class="strip-ctrl">
+        <button type="button" class="strip-btn" data-dir="-1" aria-label="Anterior" data-en-aria="Previous">←</button>
+        <button type="button" class="strip-btn" data-dir="1" aria-label="Siguiente" data-en-aria="Next">→</button>
+      </div>
+    </div>
+    <div class="strip reveal" data-gallery="frc" tabindex="0" aria-label="En la cancha · Nuts &amp; Volts 7725" data-en-aria="On the field · Nuts &amp; Volts 7725">
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/frc-match-640.webp">
+          <img src="assets/img/frc-match-640.jpg" data-full="assets/img/frc-match-1200.webp" width="1200" height="800" loading="lazy" decoding="async" alt="El equipo en acción durante un partido" data-en-alt="The team in action during a match">
+        </picture>
+        <figcaption class="label" data-en="Mid-match">En pleno partido</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/frc-crew-640.webp">
+          <img src="assets/img/frc-crew-640.jpg" data-full="assets/img/frc-crew-1200.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Pepe con su equipo de Nuts &amp; Volts" data-en-alt="Pepe with his Nuts &amp; Volts crew">
+        </picture>
+        <figcaption class="label" data-en="The crew">El equipo</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/frc-stands-640.webp">
+          <img src="assets/img/frc-stands-640.jpg" data-full="assets/img/frc-stands-1200.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Pepe con su equipo de Nuts &amp; Volts en las gradas" data-en-alt="Pepe with his Nuts &amp; Volts team in the stands">
+        </picture>
+        <figcaption class="label" data-en="In the stands">En las gradas</figcaption>
+      </figure>
+      <figure class="strip-item">
+        <picture>
+          <source type="image/webp" srcset="assets/img/frc-allied-640.webp">
+          <img src="assets/img/frc-allied-640.jpg" data-full="assets/img/frc-allied-1200.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Pepe con equipos aliados en una competencia" data-en-alt="Pepe with allied teams at a competition">
+        </picture>
+        <figcaption class="label" data-en="Allied teams">Equipos aliados</figcaption>
+      </figure>
+    </div>
     <div class="btn-row robo-videos reveal">
-      <a class="btn btn--line-light" href="https://youtu.be/I4mDV1xojRk" target="_blank" rel="noopener" data-en="Match 1 · Watch on YouTube ↗">Partido 1 · Ver en YouTube ↗</a>
-      <a class="btn btn--line-light" href="https://youtu.be/FyC5OHN7QJo" target="_blank" rel="noopener" data-en="Match 2 · Watch on YouTube ↗">Partido 2 · Ver en YouTube ↗</a>
+      <a class="btn btn--line-light" href="https://youtu.be/I4mDV1xojRk" target="_blank" rel="noopener" data-video="I4mDV1xojRk" data-en="▶ Match 1 · Watch video">▶ Partido 1 · Ver video</a>
+      <a class="btn btn--line-light" href="https://youtu.be/FyC5OHN7QJo" target="_blank" rel="noopener" data-video="FyC5OHN7QJo" data-en="▶ Match 2 · Watch video">▶ Partido 2 · Ver video</a>
     </div>
   </div>
 </section>
@@ -237,7 +334,7 @@
         <div class="p-media">
           <picture>
             <source type="image/webp" srcset="assets/img/efica-logo-480.webp">
-            <img src="assets/img/efica-logo-480.png" width="420" height="270" loading="lazy" decoding="async" alt="Logo de Efica" data-en-alt="Efica logo">
+            <img src="assets/img/efica-logo-480.png" width="420" height="270" loading="lazy" decoding="async" class="no-zoom" alt="Logo de Efica" data-en-alt="Efica logo">
           </picture>
         </div>
         <div class="card-body">
@@ -251,7 +348,7 @@
           <div class="p-media p-media--ink">
             <picture>
               <source type="image/webp" srcset="assets/img/nfc-keychain-480.webp">
-              <img src="assets/img/nfc-keychain-480.png" width="480" height="542" loading="lazy" decoding="async" alt="Llavero NFC diseñado en CAD" data-en-alt="NFC keychain designed in CAD">
+              <img src="assets/img/nfc-keychain-480.png" width="480" height="542" loading="lazy" decoding="async" class="no-zoom" alt="Llavero NFC diseñado en CAD" data-en-alt="NFC keychain designed in CAD">
             </picture>
           </div>
           <div class="card-body">
@@ -386,7 +483,10 @@
     <span class="label" data-en="08 · Contact">08 · Contacto</span>
     <h2 class="h2" id="t-contacto" data-en="Let's build something.">Construyamos algo.</h2>
     <p class="lead" data-en="A scholarship, an internship, a project, or just to talk engineering? Reach out.">¿Una beca, una pasantía, un proyecto o solo hablar de ingeniería? Escríbeme.</p>
-    <a class="mail" href="mailto:Cavazos.joem@gmail.com">Cavazos.joem@gmail.com</a>
+    <div class="mail-row">
+      <a class="mail" href="mailto:Cavazos.joem@gmail.com">Cavazos.joem@gmail.com</a>
+      <button type="button" class="btn btn--line-dark copy-btn" data-copy="Cavazos.joem@gmail.com" data-en="Copy email">Copiar correo</button>
+    </div>
     <div class="btn-row">
       <a class="btn btn--blue" href="assets/cv-2026-es.pdf" data-cv target="_blank" rel="noopener" data-en="View my CV">Ver mi CV</a>
       <a class="btn btn--line-dark" href="https://www.linkedin.com/in/jose-emanuel-cavazos-quintanilla-220a7b357/" target="_blank" rel="noopener">LinkedIn</a>
@@ -406,6 +506,32 @@
     <span><a href="https://instagram.com/pepe.cavq" target="_blank" rel="noopener">@pepe.cavq</a> · <a href="https://github.com/pepecavq" target="_blank" rel="noopener">pepecavq</a></span>
   </div>
 </footer>
+
+<!-- ============ Ventanas ============ -->
+<dialog class="modal modal--video" id="video-modal" aria-label="Video del partido" data-en-aria="Match video">
+  <div class="modal-bar">
+    <span class="label" data-en="Nuts &amp; Volts 7725 · Match">Nuts &amp; Volts 7725 · Partido</span>
+    <button type="button" class="modal-close" data-close aria-label="Cerrar" data-en-aria="Close">✕</button>
+  </div>
+  <div class="video-frame"></div>
+</dialog>
+
+<dialog class="modal modal--photo" id="photo-modal" aria-label="Foto" data-en-aria="Photo">
+  <div class="modal-bar">
+    <span class="label photo-count"></span>
+    <button type="button" class="modal-close" data-close aria-label="Cerrar" data-en-aria="Close">✕</button>
+  </div>
+  <figure class="photo-stage">
+    <img alt="">
+    <figcaption class="label"></figcaption>
+  </figure>
+  <button type="button" class="photo-nav photo-prev" aria-label="Foto anterior" data-en-aria="Previous photo">←</button>
+  <button type="button" class="photo-nav photo-next" aria-label="Foto siguiente" data-en-aria="Next photo">→</button>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<a class="to-top" href="#top" aria-label="Volver arriba" data-en-aria="Back to top">↑</a>
 
 <script src="js/main.js" defer></script>
 </body>
